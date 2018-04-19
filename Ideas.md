@@ -11,16 +11,19 @@
 
 ## Probes
 * Possibility of building probes from various parts that can be researched independently.
+
 **General**
 * Range or fuel
 * Size
 * Failure Chance
 * Cost
 * Power
+
 **Prospector**
 * Reveal radius 
 * Reveal Charges
 * Landing Radius
+
 **Mining**
 * Cargo
 * Mining Radius

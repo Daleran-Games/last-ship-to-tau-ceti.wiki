@@ -1,5 +1,4 @@
-# Game Design Document
-
+# Minimum Viable Product
 Use money to send a probe to a grid based asteroid. Mine the asteroid and send the minerals back to earth for profit. Use the profits to upgrade your probes and claim new asteroids.
 
 ## Core Features

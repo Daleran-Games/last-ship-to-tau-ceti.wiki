@@ -22,9 +22,9 @@ Use money to send a probe to a grid based asteroid. Mine the asteroid and send t
 * Controls: Selecting landing spot, Mining, Returning to earth
 
 ## Key Stats
-[] Reliability %
+* Reliability %
 * Cost per launch
 * Range
 * Cargo
 * Mining radius
-* # of Mining Charges 
+* Mining Charges 

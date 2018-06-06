@@ -1,5 +1,5 @@
 ## Minimum Viable Product
-* ~~Test~~
+* Basic Platform Controls
 ## Ships
 ## Combat
 ## Trading

@@ -7,8 +7,14 @@ The player controls a platformer character that he moves around the ship perform
 
 ## Ship
 ### Compartments
-The ship will be made of various compartments which link systems together and provide a container for all the parts. Each compartment has a frame, part slots, and state. Part slots are simply template for what kinds of parts can go somewhere.
+The ship will be made of various compartments which link systems together and provide a container for all the parts. Each compartment has a frame, part slots, and state. Part slots are a template for what kinds of parts can go in the slot.
 
+
+
+**Compartment States**
+* Sealed: Does the compartment contain atmosphere? If not then the it will leak based on the amount of sealed it is.
+* Power: The amount of electricity currently available for use in this compartment. If the compartment does not have power the light will turn off and atmospheric system will stop functioning.
+* Thermal: The internal temperature of the atmosphere in the compartment and the rates at which it is gaining and losing air.
 
 
 ### Systems
@@ -25,6 +31,14 @@ The ship will consist of various systems of multiple parts that must be managed 
 
 ### Parts & Items
 The ship is nothing more than a collection of parts. Other than the frame, everything on a ship is a parts. Parts will come in various sizes that can live in compartments. Some parts can be stacked and other parts 
+
+**Part Properties**
+* Conditions: The condition of the part.
+* Quality: Handles how the condition of the part degrades with normal use.
+* Armor: How the part stops projectiles or damage from cascading.
+* Size: The size of the part relative to other parts (Tiny, Small, Medium, Large, Huge, Hull) Also controls whether a projectile will miss the part or hit the part.
+* Heat: The thermal capacity of the part, the rate it can exchange it, and the current heat of the part.
+* 
 
 **Part States**
 * Installed: The part is installed in a compartment and is in use. It cannot be moved without uninstalling it.

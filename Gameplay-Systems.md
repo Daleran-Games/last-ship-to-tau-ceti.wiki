@@ -7,10 +7,13 @@ The player controls a platformer character that he moves around the ship perform
 
 ## Ship
 ### Compartments
-The ship will be made of various compartments which link systems together and 
+The ship will be made of various compartments which link systems together and provide a container for all the parts. Each compartment has a frame, part slots, and state. Part slots are simply template for what kinds of parts can go somewhere.
+
+
+
 ### Systems
 The ship will consist of various systems of multiple parts that must be managed by the player. The list below is categorized by the importance of each system to test the concepts.
-1. **Power:** Power is created by converting a fuel into power. The power systems are then distributed throughout the ship via conduits. Conduits will be placed on a grid system and can be placed anywhere in the ship.
+1. **Power:** Power is created by converting a fuel into power. The power systems are then distributed throughout the ship via conduits. Conduits can be placed on a grid system to route power anywhere in a ship. Almost all ship systems use power in some way.
 2. **Fuel:**
 3. **Damage and Condition:**
 4. **Cargo:**
@@ -18,8 +21,15 @@ The ship will consist of various systems of multiple parts that must be managed 
 6. **Oxygen:**
 7. **Heating & Cooling:**
 8. **Sensors and Radar:**
+9. **Armor:** Armor is a closely related to condition but not quite the same. Armor is the the ability of any part to stop a projectile from passing through it. The projectile can pass by, pass through, or be stopped by the part.
 
 ### Parts & Items
+The ship is nothing more than a collection of parts. Other than the frame, everything on a ship is a parts. Parts will come in various sizes that can live in compartments. Some parts can be stacked and other parts 
+
+**Part States**
+* Installed: The part is installed in a compartment and is in use. It cannot be moved without uninstalling it.
+* Secured: The part is not installed but is stored and secured on the ship, either in a crate, shelf, or floor attachment. 
+* Active: The part is installed and actively functioning. Not all parts need to be activated, only parts that actively do something such as a reactor. 
 
 ## Combat
 

@@ -1,7 +1,5 @@
-## Minimum Viable Product
+## Control
 * ~~Basic Platform Controls~~
 ## Ships
 ## Combat
-## Trading
-## Setting
-## Factions
+## Game Loop

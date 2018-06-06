@@ -1,5 +1,5 @@
 ## Minimum Viable Product
-_* Test
+* ~~Test~~
 ## Ships
 ## Combat
 ## Trading
